@@ -1,5 +1,13 @@
 Welcome to the AES-Encryption wiki!
 
+There are 4 parts to this
+
+* The AES 128bit encryption application (this)
+* The bootloader - https://github.com/karlyamashita/bootloaderV2
+* The Application firmware or the running application -
+* The PC firmware updater -
+
+
 A command line program that Encrypts/Decrypts Intel Hex 16 files.
 
 ### Description
