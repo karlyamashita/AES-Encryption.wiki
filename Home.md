@@ -5,7 +5,7 @@ A command line program that Encrypts/Decrypts Intel Hex 16 files.
 ### Description
 The AES encryption section is based off Kokke's aes.c/h files https://github.com/kokke/tiny-AES-c and converted to C# for Visual Studio 2017
 
-I've currently only have 128bit encryption enabled and tested. I have not tested 192 or 256bit so those sections are commented out.
+I've currently only have 128bit encryption enabled and tested. I have not tested 192 or 256bit so those sections are commented out. You can generate your own UUID (Google UUID Generator) and replace the UUID in the source code.
 
 ## Instructions
 This is a quick and dirty instruction. When i have time i'll write a more precise instruction.
