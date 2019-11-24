@@ -7,11 +7,8 @@ There are 4 parts to this
 * The Application firmware or the running application -
 * The PC firmware updater -
 
-
-A command line program that Encrypts/Decrypts Intel Hex 16 files.
-
 ### Description
-The AES encryption section is based off Kokke's aes.c/h files https://github.com/kokke/tiny-AES-c and converted to C# for Visual Studio 2017
+A command line program that Encrypts/Decrypts Intel Hex 16 files. The AES encryption section is based off Kokke's aes.c/h files https://github.com/kokke/tiny-AES-c and converted to C# for Visual Studio 2017
 
 I've currently only have 128bit encryption enabled and tested. I have not tested 192 or 256bit so those sections are commented out. You can generate your own GUID (Google GUID Generator) and replace the GUID in the source code. GUID can also be referred to as UUID.
 
