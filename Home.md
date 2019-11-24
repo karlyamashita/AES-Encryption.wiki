@@ -7,7 +7,7 @@ The AES encryption section is based off Kokke's aes.c/h files https://github.com
 
 I've currently only have 128bit encryption enabled and tested. I have not tested 192 or 256bit so those sections are commented out.
 
-### Instructions
+## Instructions
 This is a quick and dirty instruction. When i have time i'll write a more precise instruction.
 
 ### Application Firmware
