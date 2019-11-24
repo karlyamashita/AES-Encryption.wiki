@@ -17,8 +17,8 @@ The universal bootloader https://github.com/karlyamashita/bootloaderV2 for the S
 I've used Keil IDE to compile a project and after a build ran a batch file "runcmd.bat". So in options under "User" you'll have to add the path to the batch file. Modify the rumcmd.bat for your project paths.
 You can add a revision file to your project "revision.h" so the encrypted file will add a revision number to the file name you provide. if you don't add a revisin file then the file name will be as what name you input.
 I've included a default 128bit (GUID) key in the program but you can change it to your own GUID. Or in the batch file you can add a GUID and it'll replace the default embedded GUID on the fly.
-Note: the source code has not been added to github yet. 
+_Note: the source code has not been added to github yet._ 
 
 ### PC Firmware updater
-The PC firmware updater which is a program to transfer encrypted hex file over USB to target microcontroller which in this case was for a STM32F105. Note: the source code has not been added to github yet.
+The PC firmware updater which is a program to transfer encrypted hex file over USB to target microcontroller which in this case was for a STM32F105. _Note: the source code has not been added to github yet._
 
