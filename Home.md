@@ -2,12 +2,12 @@ Welcome to the AES-Encryption wiki!
 
 A command line program that Encrypts/Decrypts Intel Hex 16 files.
 
-###Description
+### Description
 The AES encryption section is based off Kokke's aes.c/h files https://github.com/kokke/tiny-AES-c and converted to C# for Visual Studio 2017
 
 I've currently only have 128bit encryption enabled and tested. I have not tested 192 or 256bit so those sections are commented out.
 
-###Instructions
+### Instructions
 This is a quick and dirty instruction. When i have time i'll write a more precise instruction.
 
 I've used Keil IDE to compile a project and after a build ran a batch file "runcmd.bat". So in options under "User" you'll have to add the path to the batch file. Modify the rumcmd.bat for your project paths.
